@@ -1,0 +1,14 @@
+node_modules/
+.next/
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.local
+*.db
+chroma_db/
+verify_report.json
+.coverage
+*.log
+.cache/
+*.tsbuildinfo
